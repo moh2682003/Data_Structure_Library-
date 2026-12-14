@@ -19,7 +19,7 @@ The library supports the following operations:
 - 🔹 **Update node values**
 - 🔹 **Generic (Template-based)**
 
-This makes it useful for data structures, algorithms, and educational purposes when learning pointer-based structures in C++. :contentReference[oaicite:0]{index=0}
+This makes it useful for data structures, algorithms, and educational purposes when learning pointer-based structures in C++.
 
 ---
 
